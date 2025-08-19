@@ -1,0 +1,25 @@
+via nce search nr of hs of bb nr
+select phone number of alias als je BB
+
+klik onu list
+ga naar gpon onu
+recht klik op onu
+
+maintain ont
+om remote te doen via nce
+klik wifi config
+
+daarna query
+klik op ssid naam dat je wil aanpassen 
+pass ssid aan in config detail tab, en dan config
+via authentication tab kun je password veranderen
+
+om remote op die ont self
+klik remote acces to onu webpage
+set temporary onu username and password
+klik ok en create open webpages
+
+daarna log je in met de temporary name en password
+daarna skip je de config stappen
+na 100% en succesfull melding klik dan terug naar homepage
+dan kom je op de ont webpage waar je de config kan uitvoeren.
